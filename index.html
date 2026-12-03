@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">수원시 싱크대 하수구 배수관 막힘 뚫음 뻥 뚫는곳 | 010-7714-3650</title>
+  <meta id="meta-desc" name="description" content="수원시 전지역 싱크대, 하수구, 배수관 막힘 뚫음 전문. 24시간 긴급 출동, 고압세척, 배관 내시경 정밀 진단. 상담문의 010-7714-3650" />
+  <meta id="meta-keywords" name="keywords" content="수원시 하수구 막힘, 화성시 싱크대 막힘, 화성시 배수관 뚫음, 하수구 뻥 뚫는곳" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --primary: #0f4c81;
+      --primary-dark: #093256;
+      --accent: #ff6b00;
+      --accent-hover: #e05d00;
+      --bg: #f4f7fa;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "맑은 고딕", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding-bottom: 85px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* 상단 헤더 */
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .header-call-btn {
+      background: var(--accent);
+      color: #ffffff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s;
+    }
+
+    .header-call-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    /* 메인 히어로 배너 */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #ffffff;
+      padding: 46px 18px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.65rem, 4vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      margin-bottom: 24px;
+      word-break: keep-all;
+    }
+
+    .hero-phone-box {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      background: #ffffff;
+      color: var(--text);
+      padding: 16px 32px;
+      border-radius: 16px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+      transition: transform 0.2s;
+    }
+
+    .hero-phone-box:hover {
+      transform: translateY(-2px);
+    }
+
+    .hero-phone-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .hero-phone-num {
+      font-size: clamp(1.7rem, 5vw, 2.35rem);
+      font-weight: 900;
+      color: var(--primary-dark);
+      letter-spacing: -0.5px;
+    }
+
+    /* 메인 컨테이너 & 카드 */
+    .container {
+      max-width: 1040px;
+      margin: 24px auto;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 26px 22px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+    }
+
+    .section-title {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border-bottom: 2px solid #f1f5f9;
+      padding-bottom: 12px;
+    }
+
+    /* 4대 핵심 시공 분야 */
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .service-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .service-item h3 {
+      font-size: 1.06rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .service-item p {
+      font-size: 0.93rem;
+      color: #475569;
+    }
+
+    /* 작업 사진 갤러리 */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .gallery-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+      background: #e2e8f0;
+    }
+
+    .gallery-caption {
+      padding: 14px;
+    }
+
+    .gallery-caption h4 {
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 5px;
+    }
+
+    .gallery-caption p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* 5000자 전문 가이드 본문 스타일 */
+    .guide-article h3 {
+      font-size: 1.15rem;
+      color: var(--primary);
+      margin: 26px 0 10px;
+      padding-left: 10px;
+      border-left: 4px solid var(--accent);
+    }
+
+    .guide-article h3:first-child {
+      margin-top: 4px;
+    }
+
+    .guide-article p {
+      margin-bottom: 14px;
+      font-size: 0.98rem;
+      color: #334155;
+      text-align: justify;
+      word-break: keep-all;
+    }
+
+    /* 동 이름 및 키워드 태그 박스 */
+    .dong-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 16px;
+    }
+
+    .dong-box h4 {
+      font-size: 1rem;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag-item {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: #334155;
+      font-size: 0.84rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    /* 지도 섹션 */
+    .map-info {
+      margin-bottom: 14px;
+      font-size: 0.96rem;
+    }
+
+    .map-info p {
+      margin-bottom: 6px;
+    }
+
+    .map-container {
+      width: 100%;
+      height: 320px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .map-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .map-link-btn {
+      text-align: center;
+      padding: 12px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      background: #f1f5f9;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .map-link-btn:hover {
+      background: #e2e8f0;
+    }
+
+    /* 푸터 */
+    footer {
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* 모바일 하단 고정바 */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 10px 14px;
+      z-index: 200;
+      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .bottom-btn {
+      padding: 13px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-call {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-sms {
+      background: var(--primary);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 네비게이션 -->
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <i class="fa-solid fa-wrench"></i>
+        <span><span data-bind="regionName">화성시</span> <span data-bind="companyName">뻥뚫어 배관케어</span></span>
+      </a>
+      <a href="#" class="header-call-btn" data-bind-tel="true">
+        <i class="fa-solid fa-phone"></i> <span data-bind="phone">010-7714-3650</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- 메인 히어로 영역 -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge"><i class="fa-solid fa-truck-fast"></i> <span data-bind="serviceArea">화성시 전지역</span> 30분 내 긴급 출동</div>
+      <h1><span data-bind="regionName">화성시</span> 싱크대·하수구·배수관 막힘<br />속 시원하게 뻥 뚫는 곳!</h1>
+      <p>기름 슬러지, 음식물 찌꺼기, 머리카락, 석회질, 공동 배관 역류까지 최신 배관 내시경과 초고압 세척 장비로 근본 원인을 해결합니다.</p>
+      <a href="#" class="hero-phone-box" data-bind-tel="true">
+        <span class="hero-phone-label"><i class="fa-solid fa-phone-volume"></i> 터치 시 즉시 전화 연결 (24시간 연중무휴)</span>
+        <span class="hero-phone-num" data-bind="phone">010-7714-3650</span>
+      </a>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- 1. 핵심 시공 분야 -->
+    <section class="card">
+      <h2 class="section-title"><i class="fa-solid fa-screwdriver-wrench"></i> <span data-bind="regionName">화성시</span> <span data-bind="companyName">뻥뚫어 배관케어</span> 핵심 시공 분야</h2>
+      <div class="service-grid">
+        <div class="service-item">
+          <h3>1. 싱크대 막힘·역류 해결</h3>
+          <p>기름 슬러지와 유지방 덩어리로 꽉 막힌 주방 배수관을 플렉스 샤프트 스케일링으로 새 배관처럼 복원합니다.</p>
+        </div>
+        <div class="service-item">
+          <h3>2. 화장실·욕실 배수구 통수</h3>
+          <p>머리카락, 비누 찌꺼기, 석회질로 물이 빠지지 않는 욕실 바닥 유가 및 세면대 배관을 깔끔하게 뚫어드립니다.</p>
+        </div>
+        <div class="service-item">
+          <h3>3. 하수도·메인관 고압세척</h3>
+          <p>상가, 음식점, 빌라, 주택의 공동 배관 및 외부 횡주관 막힘을 초고압 수압 세척기로 한 번에 뻥 뚫어드립니다.</p>
+        </div>
+        <div class="service-item">
+          <h3>4. 배관 내시경 정밀 탐지</h3>
+          <p>반복되는 배수구 막힘과 악취 원인을 고화질 관로 내시경 카메라로 직접 화면을 보면서 정확하게 진단합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 하수구 작업 사진 4개 -->
+    <section class="card">
+      <h2 class="section-title"><i class="fa-solid fa-camera"></i> 실제 하수구·배수관 작업 현장 (4선)</h2>
+      <div class="gallery-grid" id="gallery-container"></div>
+    </section>
+
+    <!-- 3. 5,000자 분량 지역 맞춤형 상세 안내 본문 -->
+    <section class="card">
+      <h2 class="section-title"><i class="fa-solid fa-book-open"></i> <span data-bind="regionName">화성시</span> 싱크대·하수구·배수관 막힘 완벽 해결 가이드</h2>
+      <article class="guide-article" id="seo-article-body"></article>
+
+      <!-- 지역 동 이름 리스트 -->
+      <div class="dong-box">
+        <h4><i class="fa-solid fa-location-dot"></i> <span data-bind="regionName">화성시</span> 긴급 출동 가능 동·읍·면 안내</h4>
+        <div class="tag-list" id="dong-tag-list"></div>
+      </div>
+
+      <!-- 관련 검색 키워드 태그 -->
+      <div class="dong-box">
+        <h4><i class="fa-solid fa-hashtag"></i> <span data-bind="regionName">화성시</span> 하수구·싱크대 관련 주요 검색 키워드</h4>
+        <div class="tag-list" id="keyword-tag-list"></div>
+      </div>
+    </section>
+
+    <!-- 4. 출동 거점 및 지도 -->
+    <section class="card">
+      <h2 class="section-title"><i class="fa-solid fa-map-location-dot"></i> <span data-bind="regionName">화성시</span> 출동 거점 및 서비스 지역 지도</h2>
+      <div class="map-info">
+        <p><strong>업체명:</strong> <span data-bind="regionName">화성시</span> <span data-bind="companyName">뻥뚫어 배관케어</span></p>
+        <p><strong>대표번호:</strong> <a href="#" data-bind-tel="true"><strong data-bind="phone">010-7714-3650</strong></a> (365일 24시간 상담 및 출동)</p>
+        <p><strong>출동 거점:</strong> <span data-bind="address">경기도 화성시 동탄중앙로 200</span> (<span data-bind="serviceArea">화성시 전지역</span> 신속 방문)</p>
+      </div>
+      <div class="map-container">
+        <iframe id="google-map-frame" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="출동 지역 지도"></iframe>
+      </div>
+      <div class="map-actions">
+        <a href="#" target="_blank" rel="noopener" class="map-link-btn" id="naver-map-link">
+          <i class="fa-solid fa-location-arrow"></i> 네이버 지도로 보기
+        </a>
+        <a href="#" target="_blank" rel="noopener" class="map-link-btn" id="kakao-map-link">
+          <i class="fa-solid fa-map"></i> 카카오맵으로 보기
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong data-bind="regionName">화성시</strong> <strong data-bind="companyName">뻥뚫어 배관케어</strong> | 긴급출동 대표번호: <span data-bind="phone">010-7714-3650</span></p>
+    <p>출동 가능 지역: <span data-bind="dongList"></span></p>
+  </footer>
+
+  <!-- 모바일 하단 고정 액션바 -->
+  <div class="bottom-bar">
+    <a href="#" class="bottom-btn btn-call" data-bind-tel="true">
+      <i class="fa-solid fa-phone-volume"></i> 전화 상담하기
+    </a>
+    <a href="#" class="bottom-btn btn-sms" data-bind-sms="true">
+      <i class="fa-solid fa-comment-sms"></i> 문자 접수하기
+    </a>
+  </div>
+
+  <script>
+    // =========================================================================
+    // [★ 핵심 설정 영역 ★] 아래 CURRENT_CITY 값 1개만 바꾸면 사이트 전체가 자동 변경됩니다!
+    // 예: "화성시" -> "수원시" 로 수정 시 제목, 본문 5000자, 동 이름, 키워드, 지도 전부 일괄 변환
+    // =========================================================================
+    const CURRENT_CITY = "화성시";
+
+    const CITY_DATABASE = {
+      "화성시": {
+        address: "경기도 화성시 동탄중앙로 200",
+        dongs: [
+          "동탄동", "반송동", "석우동", "능동", "청계동", "영천동", "오산동", "목동", "산척동", "송동",
+          "방교동", "금곡동", "신동", "병점동", "진안동", "반월동", "기산동", "배양동", "기안동", "황계동",
+          "송산동", "안녕동", "봉담읍", "향남읍", "남양읍", "우정읍", "매송면", "비봉면", "마도면",
+          "송산면", "서신면", "팔탄면", "장안면", "정남면", "양감면", "새솔동"
+        ]
+      },
+      "수원시": {
+        address: "경기도 수원시 팔달구 효원로 241",
+        dongs: [
+          "인계동", "매탄동", "원천동", "이의동", "하동", "영통동", "망포동", "신동", "권선동", "곡반정동",
+          "세류동", "금곡동", "호매실동", "구운동", "탑동", "서둔동", "고색동", "오목천동", "정자동", "천천동",
+          "율전동", "조원동", "송죽동", "파장동", "영화동", "연무동", "화서동", "매교동", "매산동", "고등동",
+          "우만동", "지동", "행궁동", "장안동", "팔달로"
+        ]
+      }
+    };
+
+    const SITE_CONFIG = {
+      companyName: "뻥뚫어 배관케어",
+      phone: "010-7714-3650",
+      photos: [
+        {
+          src: "images/work1.jpg",
+          fallbackUrl: "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=800&q=80",
+          title: "싱크대 배수관 유지방 슬러지 스케일링",
+          desc: "기름 덩어리로 꽉 막힌 주방 배관 내벽을 회전 노즐로 깨끗하게 분쇄 및 세척한 현장"
+        },
+        {
+          src: "images/work2.jpg",
+          fallbackUrl: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80",
+          title: "고화질 배관 내시경 정밀 탐지",
+          desc: "관로 내부에 고착된 이물질과 파손 여부를 내시경 모니터로 실시간 확인하는 과정"
+        },
+        {
+          src: "images/work3.jpg",
+          fallbackUrl: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=80",
+          title: "하수도 메인관 초고압 세척 작업",
+          desc: "빌라, 상가, 단독주택 외부 횡주관 역류를 고압수 분사로 한 번에 뚫어낸 모습"
+        },
+        {
+          src: "images/work4.jpg",
+          fallbackUrl: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=800&q=80",
+          title: "화장실·욕실 배수구 통수 및 배수 테스트",
+          desc: "머리카락과 석회 이물질을 완벽히 제거한 뒤 대량 배수 테스트까지 마친 현장"
+        }
+      ]
+    };
+
+    // 약 5,000자 분량의 지역 자동 치환형 전문 본문 생성 함수
+    function buildSeoArticle(city, company, phone, dongs) {
+      const dongSample1 = dongs.slice(0, 8).join(", ");
+      const dongSample2 = dongs.slice(8, 16).join(", ");
+      const dongSample3 = dongs.slice(16, 24).join(", ");
+      const dongAll = dongs.join(", ");
+
+      return `
+        <h3>1. ${city} 싱크대·하수구·배수관 막힘, 왜 전문 장비로 한 번에 해결해야 할까요?</h3>
+        <p>
+          가정집이나 상가, 음식점, 사무실에서 갑작스럽게 싱크대 물이 내려가지 않거나 화장실 바닥 하수구에서 오수가 역류하면 일상생활과 영업에 막대한 불편이 발생합니다. 특히 ${city} 지역은 신축 아파트 단지와 대규모 택지지구, 그리고 오랜 연식의 빌라·다세대 주택과 상업 밀집 구역이 고르게 분포되어 있어 건물 구조와 배관 연식에 따라 막힘의 원인이 매우 다양하게 나타납니다. 시중에서 쉽게 구할 수 있는 액체형 배관 세정제나 압축기, 얇은 스프링 도구만으로는 배관 깊숙한 곳까지 단단하게 굳어버린 기름 슬러지와 석회질 덩어리를 제거하기 어렵습니다. 오히려 무리하게 도구를 밀어 넣다가 주름관이나 PVC 배관 연결 부위가 이탈하여 아래층 천장 누수로 번지는 사례가 적지 않습니다. ${city} ${company}(${phone})는 현장에 도착하는 즉시 배관의 구조와 막힘 지점을 정확히 파악한 뒤, 배관에 손상을 주지 않는 맞춤형 전문 장비로 처음부터 끝까지 깔끔하게 통수 작업을 진행합니다.
+        </p>
+        <p>
+          ${city} 전지역 어디든 긴급 출동 시스템을 갖추고 있어 ${dongSample1} 일대는 물론 ${dongSample2} 및 ${dongSample3} 지역까지 빠르고 신속하게 방문합니다. 주방 싱크대 하부장 누수 및 역류, 욕실 배수구 물고임, 세면대 트랩 막힘, 베란다 우수관 역류, 상가 메인 하수관 막힘까지 어떤 현장이든 풍부한 실전 경험을 바탕으로 확실한 해결책을 제시합니다.
+        </p>
+
+        <h3>2. 주방 싱크대 막힘의 주범: 유지방 슬러지와 음식물 찌꺼기 스케일링</h3>
+        <p>
+          싱크대 막힘 현상의 80% 이상은 설거지 과정에서 흘러 들어간 식용유, 육류 기름, 국물류에 포함된 유지방 성분이 차가운 배수관 내부 벽면에 닿아 하얗고 딱딱한 돌덩어리처럼 굳어지는 현상에서 비롯됩니다. 처음에는 물이 조금씩 천천히 빠지는 정도로 시작하지만, 시간이 지날수록 기름 슬러지 층이 두꺼워지면서 배관 내경이 좁아지고 결국 미세한 음식물 찌꺼기만 걸려도 물이 전혀 내려가지 않고 싱크대 개수대 위로 역류하게 됩니다. 특히 ${city}의 대단지 아파트나 빌라 구조에서는 싱크대 아래 바닥 배수구로 이어지는 횡주관 구간이 길어 슬러지가 침전되기 쉬운 환경을 가지고 있습니다.
+        </p>
+        <p>
+          이러한 유지방 슬러지는 뜨거운 물을 붓거나 화학 약품을 사용해도 겉면만 살짝 녹을 뿐 배관 벽에 붙은 핵심 덩어리는 그대로 남아 며칠 지나지 않아 다시 막히게 됩니다. ${city} ${company}는 배관 내부를 회전하며 벽면의 기름때를 정밀하게 타격해 분쇄하는 최신 플렉스 샤프트 스케일링 장비와 석션 흡입 장비를 동시에 운용합니다. 배관 안쪽에 낀 기름 덩어리를 모래알처럼 잘게 부순 뒤 강력한 흡입력으로 외부로 배출시키므로 배관 내경이 신축 당시처럼 넓고 깨끗하게 복원됩니다. 작업 완료 후에는 배관 내시경 카메라를 투입하여 고객님께서 직접 깨끗해진 배관 내부를 눈으로 확인하실 수 있도록 투명하게 안내해 드립니다.
+        </p>
+
+        <h3>3. 화장실·욕실 하수구 및 세면대·변기 배수관 막힘 정밀 해결</h3>
+        <p>
+          화장실과 욕실 배수구는 매일 사용하는 공간인 만큼 머리카락, 비누 찌꺼기, 샴푸·린스 잔여물, 치약 성분, 그리고 수돗물 속 미네랄이 굳어 생기는 석회질이 복합적으로 얽혀 막힘을 유발합니다. 특히 머리카락은 배수구 트랩이나 엘보(꺾이는 구간)에 한 번 걸리면 그물망 역할을 하면서 다른 이물질을 계속 붙잡아 단단한 덩어리를 형성합니다. 또한 인테리어 공사나 리모델링 이후 시멘트 가루나 백시멘트 찌꺼기가 배수관 내부에서 굳어 물길을 막는 경우도 ${city} 현장에서 자주 발견됩니다.
+        </p>
+        <p>
+          ${city} ${company}(${phone})는 화장실 바닥 유가, 샤워부스 배수구, 세면대 팝업 및 P트랩, 양변기 오수관까지 각각의 배관 직경과 재질에 알맞은 전용 노즐과 석션 장비를 적용합니다. 배수구에서 올라오는 불쾌한 하수구 악취 역시 배관 내부의 부패한 슬러지나 트랩 기능 상실이 원인인 경우가 많으므로, 통수 작업과 동시에 악취 유입 경로까지 꼼꼼하게 점검해 쾌적한 욕실 환경을 되찾아 드립니다.
+        </p>
+
+        <h3>4. 상가·음식점·빌라 공동 배관(횡주관) 초고압 세척 공법</h3>
+        <p>
+          일반 가정집과 달리 식당, 카페, 미용실, 병원, 상가 건물이나 다세대 빌라의 공동 메인 하수관은 여러 세대와 매장에서 배출되는 대량의 기름기와 오수가 한곳으로 모이기 때문에 막힘의 규모가 훨씬 큽니다. 1층이나 저층부 화장실, 싱크대 바닥에서 갑자기 물이 솟구쳐 오른다면 개별 세대 배관이 아닌 건물 전체가 함께 쓰는 메인 횡주관이 막혔을 가능성이 매우 높습니다. 이럴 때는 일반 전동 스프링 작업만으로는 일시적인 구멍만 뚫릴 뿐 곧바로 재발하게 됩니다.
+        </p>
+        <p>
+          ${city} ${company}는 고압 엔진 세척기를 차량에 탑재하여 강력한 수압을 발생시키는 초고압 세척 공법을 시행합니다. 배관 내부로 진입한 특수 역분사 노즐이 전방의 단단한 슬러지를 뚫고 나아감과 동시에 후방으로 강력한 물줄기를 분사하여 배관 벽면에 들러붙은 기름 슬러지, 나무뿌리, 토사, 생활 쓰레기를 맨홀 방향으로 완벽하게 밀어내 배출합니다. ${city} 내 상가 번화가와 음식점 주방 배관 정기 관리 및 긴급 고압세척 역시 합리적인 비용과 확실한 기술력으로 책임 시공해 드립니다.
+        </p>
+
+        <h3>5. 배관 내시경 정밀 탐지 및 재발 방지를 위한 사후 관리 원칙</h3>
+        <p>
+          원인을 알 수 없는 반복적인 하수구 막힘은 배관의 기울기(구배) 불량, 지반 침하로 인한 배관 처짐, 배관 이음새 파손, 또는 공사 중 유입된 건축 폐기물 등 구조적인 문제가 숨어 있는 경우가 많습니다. 무작정 땅을 파거나 바닥을 뜯어내는 공사를 진행하기 전에 고화질 배관 내시경 카메라로 관로 내부를 정밀하게 촬영하면 정확한 문제 위치와 깊이를 오차 없이 찾아낼 수 있어 불필요한 공사 비용과 시간을 획기적으로 절감할 수 있습니다.
+        </p>
+        <p>
+          ${city} ${company}는 작업 전 충분한 현장 진단과 투명한 견적 안내를 원칙으로 하며, 작업 도중 추가 비용을 임의로 요구하지 않습니다. 모든 통수 및 세척 작업이 끝난 뒤에는 다량의 물을 한꺼번에 흘려보내는 통수 테스트와 내시경 최종 검수를 거쳐 완벽하게 해결되었음을 확인해 드립니다. 평상시 싱크대 거름망을 꼼꼼히 사용하고 기름기가 많은 프라이팬이나 냄비는 키친타월로 한 번 닦아낸 뒤 설거지하시며, 주 1회 정도 따뜻한 물에 과탄산소다를 녹여 배수관을 헹궈주시면 배관 수명을 훨씬 오래 유지할 수 있습니다.
+        </p>
+
+        <h3>6. ${city} 전지역 24시간 긴급 출동 및 신속 상담 안내</h3>
+        <p>
+          하수구와 싱크대 막힘은 평일 낮뿐만 아니라 주말, 공휴일, 늦은 밤이나 새벽 시간에도 예고 없이 찾아옵니다. 물이 역류해 바닥이 잠기거나 영업을 중단해야 하는 위급한 상황이라면 망설이지 마시고 언제든 ${city} ${company} 대표번호(${phone})로 연락해 주십시오. 현재 계신 위치가 ${dongAll} 등 ${city} 어느 지역이든 가장 가까운 곳에 대기 중인 전문 엔지니어가 최단 시간 내에 출동하여 고객님의 불편을 속 시원하게 해결해 드리겠습니다.
+        </p>
+      `;
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const city = CURRENT_CITY.trim();
+      const cityData = CITY_DATABASE[city] || {
+        address: `경기도 ${city} 시청로 1`,
+        dongs: [`${city} 중앙동`, `${city} 중심상가`, `${city} 전지역`]
+      };
+
+      const company = SITE_CONFIG.companyName.trim();
+      const phone = SITE_CONFIG.phone.trim();
+      const phoneDigits = phone.replace(/[^0-9]/g, "");
+      const serviceArea = `${city} 전지역`;
+      const address = cityData.address;
+      const dongs = cityData.dongs;
+      const dongListText = dongs.join(", ");
+
+      // 1. 브라우저 타이틀 및 메타 태그 자동 업데이트
+      document.title = `${city} 싱크대 하수구 배수관 막힘 뚫음 뻥 뚫는곳 | ${company} (${phone})`;
+      const metaDesc = document.getElementById("meta-desc");
+      if (metaDesc) {
+        metaDesc.setAttribute(
+          "content",
+          `${city} 전지역 (${dongListText}) 싱크대, 하수구, 배수관 막힘 뚫음 뻥 뚫는곳 ${company}. 24시 긴급 출동, 고압세척, 배관 내시경 정밀 진단 문의 ${phone}`
+        );
+      }
+
+      const keywords = [
+        `${city} 하수구 막힘`, `${city} 싱크대 막힘`, `${city} 배수관 뚫음`, `${city} 하수구 뻥 뚫는곳`,
+        `${city} 싱크대 역류`, `${city} 화장실 하수구`, `${city} 욕실 배수구 막힘`, `${city} 하수구 고압세척`,
+        `${city} 배관 내시경`, `${city} 24시 하수구`, `${city} 상가 하수구`, `${city} 변기 막힘`,
+        ...dongs.slice(0, 12).map((dong) => `${city} ${dong} 하수구`),
+        ...dongs.slice(0, 12).map((dong) => `${city} ${dong} 싱크대`)
+      ];
+
+      const metaKeywords = document.getElementById("meta-keywords");
+      if (metaKeywords) {
+        metaKeywords.setAttribute("content", keywords.join(", "));
+      }
+
+      // 2. data-bind 텍스트 일괄 치환
+      const bindMap = {
+        regionName: city,
+        companyName: company,
+        phone: phone,
+        serviceArea: serviceArea,
+        address: address,
+        dongList: dongListText
+      };
+
+      document.querySelectorAll("[data-bind]").forEach((el) => {
+        const key = el.getAttribute("data-bind");
+        if (Object.prototype.hasOwnProperty.call(bindMap, key)) {
+          el.textContent = bindMap[key];
+        }
+      });
+
+      // 3. 전화(tel:) 및 문자(sms:) 링크 일괄 연결
+      document.querySelectorAll("[data-bind-tel]").forEach((el) => {
+        el.setAttribute("href", `tel:${phoneDigits}`);
+      });
+
+      document.querySelectorAll("[data-bind-sms]").forEach((el) => {
+        el.setAttribute("href", `sms:${phoneDigits}`);
+      });
+
+      // 4. 작업 사진 4개 렌더링 (로컬 파일 없으면 fallbackUrl 자동 표시)
+      const galleryContainer = document.getElementById("gallery-container");
+      if (galleryContainer) {
+        galleryContainer.innerHTML = SITE_CONFIG.photos
+          .map(
+            (photo) => `
+            <div class="gallery-card">
+              <img src="${photo.src}" alt="${city} ${photo.title}" onerror="this.onerror=null; this.src='${photo.fallbackUrl}';" />
+              <div class="gallery-caption">
+                <h4>${photo.title}</h4>
+                <p>${photo.desc}</p>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+      }
+
+      // 5. 5,000자 분량 본문 자동 삽입
+      const articleBody = document.getElementById("seo-article-body");
+      if (articleBody) {
+        articleBody.innerHTML = buildSeoArticle(city, company, phone, dongs);
+      }
+
+      // 6. 동 이름 태그 및 관련 키워드 태그 렌더링
+      const dongTagList = document.getElementById("dong-tag-list");
+      if (dongTagList) {
+        dongTagList.innerHTML = dongs
+          .map((dong) => `<span class="tag-item">${city} ${dong}</span>`)
+          .join("");
+      }
+
+      const keywordTagList = document.getElementById("keyword-tag-list");
+      if (keywordTagList) {
+        keywordTagList.innerHTML = keywords
+          .map((kw) => `<span class="tag-item">#${kw}</span>`)
+          .join("");
+      }
+
+      // 7. 구글 지도, 네이버 지도, 카카오맵 자동 연동
+      const encodedQuery = encodeURIComponent(`${city} 하수구 배수관 막힘`);
+      const encodedAddress = encodeURIComponent(address);
+
+      const googleFrame = document.getElementById("google-map-frame");
+      if (googleFrame) {
+        googleFrame.src = `https://maps.google.com/maps?q=${encodedAddress}&t=&z=13&ie=UTF8&iwloc=&output=embed`;
+      }
+
+      const naverLink = document.getElementById("naver-map-link");
+      if (naverLink) {
+        naverLink.href = `https://map.naver.com/v5/search/${encodedQuery}`;
+      }
+
+      const kakaoLink = document.getElementById("kakao-map-link");
+      if (kakaoLink) {
+        kakaoLink.href = `https://map.kakao.com/?q=${encodedQuery}`;
+      }
+    });
+  </script>
+</body>
+</html>
